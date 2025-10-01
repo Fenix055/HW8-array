@@ -7,33 +7,51 @@ public class Main {
 
         /// Task 2
         for (byte i = 0; i < arr1.length; i++) {
-            System.out.print(arr1[i] + " ");
+            if (i > 0) {
+                System.out.print(", ");
+            }
+            System.out.print(arr1[i]);
         }
         System.out.println();
 
         for (byte i = 0; i < arr2.length; i++) {
-            System.out.print(arr2[i] + " ");
+            if (i > 0) {
+                System.out.print(", ");
+            }
+            System.out.print(arr2[i]);
         }
         System.out.println();
 
         for (byte i = 0; i < arr3.length; i++) {
-            System.out.print(arr3[i] + " ");
+            if (i > 0) {
+                System.out.print(", ");
+            }
+            System.out.print(arr3[i]);
         }
         System.out.println();
 
         /// Task 3
         for (byte i = (byte) (arr1.length - 1); i >= 0; i--) {
-            System.out.print(arr1[i] + " ");
+            if (i < arr1.length - 1) {
+                System.out.print(", ");
+            }
+            System.out.print(arr1[i]);
         }
         System.out.println();
 
         for (byte i = (byte) (arr2.length - 1); i >= 0; i--) {
-            System.out.print(arr2[i] + " ");
+            if (i < arr2.length - 1) {
+                System.out.print(", ");
+            }
+            System.out.print(arr2[i]);
         }
         System.out.println();
 
         for (byte i = (byte) (arr3.length - 1); i >= 0; i--) {
-            System.out.print(arr3[i] + " ");
+            if (i < arr3.length - 1) {
+                System.out.print(", ");
+            }
+            System.out.print(arr3[i]);
         }
         System.out.println();
 
